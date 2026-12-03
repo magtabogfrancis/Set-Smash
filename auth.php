@@ -45,8 +45,7 @@ function require_role($allowedRoles = []) {
         $target = trim((string)$allowedRole);
         if (strcasecmp($role, $target) === 0) {
             $allowed = true;
-            break;
-        }
+            break;}
         if (
             (strcasecmp($target, "Manager") === 0 || strcasecmp($target, "Admin") === 0 || strcasecmp($target, "Venue Manager") === 0)
             && is_admin()
